@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "EB Garamond", Georgia, serif;
+  --font-display: "EB Garamond", Georgia, serif;
+
+  --color-surface: rgba(255, 255, 255, 0.08);
+  --color-surface-dim: rgba(255, 255, 255, 0.04);
+  --color-surface-bright: rgba(255, 255, 255, 0.15);
+  --color-surface-container-lowest: rgba(255, 255, 255, 0.03);
+  --color-surface-container-low: rgba(255, 255, 255, 0.05);
+  --color-surface-container: rgba(255, 255, 255, 0.08);
+  --color-surface-container-high: rgba(255, 255, 255, 0.12);
+  --color-surface-container-highest: rgba(255, 255, 255, 0.18);
+  --color-on-surface: #ffffff;
+  --color-on-surface-variant: rgba(255, 255, 255, 0.85);
+  --color-inverse-surface: #ffffff;
+  --color-inverse-on-surface: #1e1b4b;
+  --color-outline: rgba(255, 255, 255, 0.28);
+  --color-outline-variant: rgba(255, 255, 255, 0.12);
+  
+  --color-primary: #ffffff;
+  --color-on-primary: #1e1b4b;
+  --color-primary-container: rgba(255, 255, 255, 0.18);
+  --color-on-primary-container: #22d3ee;
+  --color-inverse-primary: #22d3ee;
+  
+  --color-secondary: rgba(255, 255, 255, 0.68);
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: rgba(255, 255, 255, 0.1);
+  --color-on-secondary-container: #38bdf8;
+  
+  --color-tertiary: #f43f5e;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: rgba(244, 63, 94, 0.2);
+  --color-on-tertiary-container: #fb7185;
+  --color-tertiary-fixed: rgba(255, 255, 255, 0.2);
+  --color-tertiary-fixed-dim: rgba(255, 255, 255, 0.12);
+  --color-on-tertiary-fixed: #ffffff;
+  --color-on-tertiary-fixed-variant: #22d3ee;
+
+  --color-gold: #fbbf24;
+  
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  body {
+    background: linear-gradient(135deg, #110e29 0%, #1a103c 40%, #310825 80%, #44062a 100%) no-repeat fixed;
+    background-size: cover;
+    color: #ffffff;
+    font-family: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+}
+
+/* Scrollbar behaviors */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.book-card-inner-glow {
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.18), 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.book-inner-glow {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.book-cover-glow {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3), 0 16px 36px -8px rgba(0, 0, 0, 0.5);
+}
+
+/* Global Button & Element Overrides for Glass Theme coherence */
+button.bg-primary, 
+.bg-primary.text-white {
+  background-color: #ffffff !important;
+  color: #110e29 !important;
+  border-color: #ffffff !important;
+  font-weight: 700 !important;
+}
+button.bg-primary:hover,
+.bg-primary.text-white:hover {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.3);
+}
+
+/* Glass panel notifications and alert states */
+div.bg-primary {
+  background: rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+}
+
+/* Custom cards with elegant transparent backing */
+.bg-surface,
+.bg-surface-container,
+.bg-surface-container-low,
+.bg-surface-container-high,
+.bg-surface-container-highest {
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.text-primary,
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+}

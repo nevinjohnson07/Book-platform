@@ -1,0 +1,6 @@
+{
+  "name": "Bibliophile Sanctuary",
+  "description": "An elegant, quiet, and inviting digital library sanctuary. Browse trending books, read community reviews, search and filter classics, customize your reading profile, and discover personalized classics in an eye-safe warm book-paper theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
